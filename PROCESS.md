@@ -1,14 +1,14 @@
 ## What I Built
-I built a simple MCP server that adds task timing functionality to Claude Code. The server provides two tools: one to start a timer and another to stop it and calculate elapsed time. I chose this design because it is simple, useful, and demonstrates how MCP tools interact with local files.
+I built a simple MCP server that adds task timing functionality to Claude Code. The server provides two tools: one to start a timer and another to stop it and calculate elapsed time for a named task. I chose this design because it is simple, practical, and clearly demonstrates how MCP tools interact with the local file system. Each timer is stored as a file, which made the logic easy to follow and debug.
 
 ## How Claude Code Helped
-Claude Code generated the initial server structure, including the MCP SDK setup and tool definitions. A prompt asking for a simple two-tool server worked well. Claude also helped fix a file path issue when saving timer data.
+Claude Code helped generate the initial structure of the MCP server, including importing the MCP SDK and defining tool schemas. A prompt asking for a simple two-tool server worked well and produced readable, commented code. Claude Code also helped adjust file handling logic when I needed to ensure timer data was saved and retrieved correctly.
 
 ## Debugging Journey
-I encountered an error related to file paths when testing the server. The timer files were not being created correctly. I fixed this by ensuring the directory existed before writing files. Testing with `node index.js` helped confirm the server ran without errors.
+During testing, I encountered an issue where timer files were not being created properly. This caused the stop_timer tool to fail because it could not find the saved start time. I debugged this by running the server locally with `node index.js` and reviewing the file paths. The issue was resolved by ensuring the directory existed before writing files.
 
 ## How MCP Works
-MCP servers expose tools that AI coding tools can call. The server runs locally and communicates with Claude Code through standard input/output. Each tool is defined with parameters and a handler function that performs actions like reading or writing files.
+MCP servers run locally and expose tools that AI coding tools like Claude Code can call. Communication happens through standard input and output. Each tool has defined parameters and a handler function that performs actions such as reading or writing files and returning results.
 
 ## What I’d Do Differently
-Next time, I would add better error handling for missing timers and possibly return formatted time instead of just seconds.
+If I had more time, I would improve error handling, add formatted time output, and allow multiple timers to run simultaneously.

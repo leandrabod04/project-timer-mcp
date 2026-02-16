@@ -1,6 +1,6 @@
 # Project Timer MCP Server
 
-This MCP server adds a simple task timer to Claude Code. It allows starting and stopping timers for named tasks and returns the elapsed time. This is useful for tracking how long coding or study tasks take directly inside an AI coding workflow.
+This MCP server adds a simple task timer capability to Claude Code. It allows users to start and stop timers for named tasks and returns the elapsed time in seconds. This is useful for tracking how long coding, studying, or other development tasks take directly inside an AI-assisted workflow. The server is designed to be lightweight and easy to understand for beginners learning how MCP servers work.
 
 ## Installation
 1. Clone the repository
@@ -15,4 +15,4 @@ This MCP server adds a simple task timer to Claude Code. It allows starting and 
 - Track multiple tasks by using different task names
 
 ## Limitations
-Timers persist only as local files and are not meant for long-term tracking or concurrent users.
+Timers persist only as local files and are intended for single-user, short-term task tracking.
