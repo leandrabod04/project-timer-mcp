@@ -1,0 +1,14 @@
+{
+  "name": "project-timer-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP server that tracks time spent on tasks",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "license": "ISC",
+  "type": "module"
+}
